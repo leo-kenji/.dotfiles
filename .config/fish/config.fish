@@ -14,6 +14,7 @@ if status is-interactive
     # Update PATH
     set -x PATH $HOME/.local/bin $PATH
     set -x PATH $HOME/.cargo/bin $PATH
+    set -x PATH $HOME/.ghcup/bin $PATH
     set -x PATH $HOME/.config/emacs/bin $PATH
 
     if command -v atuin > /dev/null
