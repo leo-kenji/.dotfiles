@@ -34,6 +34,10 @@ if status is-interactive
         echo "Zoxide is not installed. Ignoring."
     end
 
+    if command -v helix >/dev/null
+        alias hx helix
+    end
+
     # source ~/.config/fish/aliases.fish
     for file in ~/.config/fish/conf.d/aliases/*.fish
         source $file
